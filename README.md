@@ -77,7 +77,7 @@ const Saif = {
 ### ✨ Quote of Devotion
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=RADHAKRISHNALOVEPERMANENT;AMMALOVEBLESSINGSONRECURSION;Faith+in+code+and+love+in+every+commit"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=MDSAIFALI;AMMALOVEBLESSINGSONRECURSION;Faith+in+code+and+love+in+every+commit"/>
 </p>
 
 ---
