@@ -1,15 +1,15 @@
 <!-- MD SAIF ALI -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7C62A&center=true&vCenter=true&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Manne+KiretyChowdary;Frontend+Wizard+with+AI+Powers;Weaving+Code+%26+Devotion+Together!"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F7C62A&center=true&vCenter=true&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Md+Saif+Ali;Frontend+Wizard+with+AI+Powers;Weaving+Code+%26+Devotion+Together!"/>
 </h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kiretychowdary&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views"/>
+  <img src="https://komarev.com/ghpvc/?username=mdsaifali&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kiretychowdary&theme=monokai&margin-w=10&no-bg=true&no-frame=true" />
+  <img src="https://github-profile-trophy.vercel.app/?username=mdsaifali&theme=monokai&margin-w=10&no-bg=true&no-frame=true" />
 </p>
 
 ---
@@ -59,9 +59,9 @@ const Saif = {
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kiretychowdary&show_icons=true&theme=radical&count_private=true&border_radius=15" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiretychowdary&theme=radical&border_radius=15" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiretychowdary&layout=compact&theme=radical&border_radius=15" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mdsaifali&show_icons=true&theme=radical&count_private=true&border_radius=15" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdsaifali&theme=radical&border_radius=15" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdsaifali&layout=compact&theme=radical&border_radius=15" />
 </p>
 
 ---
@@ -85,5 +85,5 @@ const Saif = {
 ### 🖼️ Featured Project Banner
 
 <p align="center">
-  <img src="https://github-readme-banner.vercel.app/api?text=Welcome+to+Kirety's+World!&icon=💻&color=gradient&animation=wave" alt="Banner"/>
+  <img src="https://github-readme-banner.vercel.app/api?text=Welcome+to+Saif's+World!&icon=💻&color=gradient&animation=wave" alt="Banner"/>
 </p>
